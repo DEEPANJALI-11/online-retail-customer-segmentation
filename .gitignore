@@ -2,3 +2,7 @@
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+.DS_Store
+.vscode/settings.json
+data_cleaning/online_retail_flagged.csv
+data_cleaning/online_retail_flagged_v2.csv
